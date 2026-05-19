@@ -256,7 +256,3 @@ The MLflow integration ensures every training decision is logged and reproducibl
 - **Multi-Language Support** — Extend to non-English reviews with multilingual BERT
 - **Active Learning** — Prioritize labeling uncertain predictions to improve the model
 - **A/B Testing** — Deploy multiple model versions and measure production performance
-
-## Contributing
-
-Contributions welcome! Please open an issue or submit a pull request with improvements.
