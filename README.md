@@ -2,7 +2,9 @@
 
 Your production-grade sentiment analysis engine — fine-tuned DistilBERT model that understands context, learns from feedback, and tracks performance across every iteration.
 
-Python · DistilBERT · HuggingFace · MLflow · PyTorch
+
+
+![Python](https://img.shields.io/badge/Python-3.9+-3776ab?style=flat-square)  ![DistilBERT](https://img.shields.io/badge/DistilBERT-HuggingFace-FFD21E?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-0.100+-009688?style=flat-square)  ![MLflow](https://img.shields.io/badge/MLflow-Tracking-0194E2?style=flat-square)  ![PyTorch](https://img.shields.io/badge/PyTorch-latest-EE4C2C?style=flat-square)
 
 ## What It Does
 
