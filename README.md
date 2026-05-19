@@ -1,4 +1,4 @@
-# Sentiment.sys
+# <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/7cd9cb3a-fa9f-45a3-bfcf-26cf4c68af4d" /> Sentiment.sys
 
 Your production-grade sentiment analysis engine — fine-tuned DistilBERT model that understands context, learns from feedback, and tracks performance across every iteration.
 
