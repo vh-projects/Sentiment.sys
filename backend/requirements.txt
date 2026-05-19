@@ -1,0 +1,12 @@
+scikit-learn
+pandas
+numpy
+mlflow
+datasets
+fastapi
+uvicorn
+schedule
+joblib
+tqdm
+matplotlib
+seaborn

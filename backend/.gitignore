@@ -1,0 +1,9 @@
+data
+venv
+.env
+
+mlflow.db
+mlruns
+temp
+temp2
+distilbert_checkpoints

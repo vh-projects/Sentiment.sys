@@ -1,0 +1,6 @@
+{
+  "accuracy": 0.9218181818181819,
+  "f1_score": 0.9218150802266326,
+  "run_id": "545f395b88414e04a8befc9abdbdd9eb",
+  "model_type": "distilbert"
+}
